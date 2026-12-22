@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Lift Up Community Organization</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .hero {
+            min-height: 550px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 80px 20px;
+            color: white;
+
+            background:
+                linear-gradient(
+                    rgba(0, 45, 35, 0.75),
+                    rgba(0, 45, 80, 0.75)
+                ),
+                url("images/banner.jpg") center / cover no-repeat;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 6vw, 70px);
+            line-height: 1.1;
+            margin: 20px 0;
+        }
+
+        .hero h2 {
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .hero-description {
+            font-size: 19px;
+            max-width: 650px;
+            margin: 0 auto 25px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">LIFT UP</a>
+
+            <button id="menu-btn"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">☰</button>
+
+            <ul id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+
+                <p class="tagline">
+                    Helping Hands Change Lives
+                </p>
+
+                <h1>Lift Up Community Organization</h1>
+
+                <h2>Leaving No One Behind</h2>
+
+                <p class="hero-description">
+                    Promoting equality, protection and
+                    empowerment for women, girls, men,
+                    boys and persons with disabilities.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#programs" class="btn">
+                        Explore Our Programs
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Contact Us
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <h2>About Us</h2>
+            <p>
+                Lift Up Community Organization works to make
+                a difference in communities through protection,
+                awareness and empowerment initiatives.
+            </p>
+        </section>
+
+        <section class="section programs" id="programs">
+            <h2>Our Programs</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <h3>Gender-Based Violence</h3>
+                    <p>
+                        Promoting awareness and prevention
+                        of gender-based violence.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Child Protection</h3>
+                    <p>
+                        Supporting the safety, rights and
+                        well-being of children.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Women Empowerment</h3>
+                    <p>
+                        Promoting opportunities and
+                        participation for women.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>HIV Awareness</h3>
+                    <p>
+                        Raising HIV awareness
+                        in the community.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <h2>Contact Us</h2>
+
+            <p>Get in touch with our organization.</p>
+
+            <p>
+                <a href="tel:+211927150747">
+                    +211 927 150 747
+                </a>
+            </p>
+
+            <p>
+                <a href="tel:+211918230905">
+                    +211 918 230 905
+                </a>
+            </p>
+
+            <p>
+                <a href="tel:+256781231757">
+                    +256 781 231 757
+                </a>
+            </p>
+
+            <p>
+                <a href="mailto:liftupcommunity1@gmail.com">
+                    liftupcommunity1@gmail.com
+                </a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Lift Up Community Organization</p>
+        <p>Leaving No One Behind</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
